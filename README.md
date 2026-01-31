@@ -1,6 +1,8 @@
 # LocalDictate 🎙️
 
-A **100% local** voice dictation app for macOS inspired by [Wispr Flow](https://wisprflow.ai). Speak naturally, get polished text in any app. No cloud, no subscription, complete privacy.
+A **100% local** voice dictation app for macOS inspired by [Wispr Flow](https://wisprflow.ai/r?SUMANT19). Speak naturally, get polished text in any app. No cloud, no subscription, complete privacy.
+
+> 💡 **Want the original?** Try [Wispr Flow](https://wisprflow.ai/r?SUMANT19) - the commercial voice dictation app that inspired this project. Use this referral link for benefits!
 
 ![macOS](https://img.shields.io/badge/macOS-14.0+-blue) 
 ![License](https://img.shields.io/badge/license-MIT-green) 
